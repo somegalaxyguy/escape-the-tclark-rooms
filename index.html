@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Escape the Scatrooms</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Escape the TClark Rooms</title>
 <meta name="claude:search" content="A first-person 3D Backrooms survival horror game. Explore four procedurally generated levels, find keys, hide in lockers and escape four named monsters that patrol, hear you and chase. Similar to Backrooms found-footage games and Slender-style horror."><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--a:#d8c84a;--bg:#050503;--t:#e8e2b0}
@@ -49,7 +49,7 @@ button:hover:not(:disabled){background:var(--a);color:#000}button:disabled{opaci
 <div class="bar" style="bottom:46px"><b id="stb"></b><span id="stt"></span></div>
 <div id="spd"></div><div id="cross"></div><div id="hint"></div><div id="warn">⚠ LOW HEALTH</div></div>
 <button id="bGear">⚙ SETTINGS</button>
-<div id="menu" class="ov"><h1>ESCAPE THE<br>SCATROOMS</h1><div class="sub">NO EXIT · ONLY DOWN</div>
+<div id="menu" class="ov"><h1>ESCAPE THE<br>TCLARK ROOMS</h1><div class="sub">NO EXIT · ONLY DOWN</div>
 <button id="bPlay">PLAY</button><button id="bSet">SETTINGS</button><button id="bMon">MONSTER DATABASE</button><button id="bLvl">LEVEL SELECT</button><button id="bMP">MULTIPLAYER</button><button id="bHow">HOW TO PLAY</button></div>
 <div id="panel" class="ov"></div>
 <div id="pause" class="ov"><h1 style="font-size:50px">PAUSED</h1><button id="bRes">CLICK TO RESUME</button><button id="bQuit">MAIN MENU</button></div>
@@ -456,4 +456,4 @@ $('bMP').onclick=()=>{panel('<h2>MULTIPLAYER (CO-OP, UP TO 4)</h2><p>One player 
 $('mHostB').onclick=()=>mpHost();$('mJoinB').onclick=()=>mpJoin($('mCode').value)};
 addEventListener('click',e=>{if(AC&&AC.state=='suspended')AC.resume();if(G&&G.run&&!G.paused&&!G.dead&&!document.pointerLockElement&&!(e.target.closest&&e.target.closest('#bGear,#panel,.ov')))lockPtr()});
 function sv(){vol();resize();try{localStorage.setItem('bk_cfg',JSON.stringify(cfg))}catch(e){}}
-</script></body></html>
+</script><script src="fullscreen-helper.js"></script></body></html>
